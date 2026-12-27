@@ -141,6 +141,19 @@ Use shell variables or copy [the example settings](backend/.env.example) to `bac
 
 Run the offline tests before opening a pull request. Include synthetic fixtures and the expected behavior. Never post credentials, account IDs, real resource names, billing data, raw AWS responses or unredacted reports in issues or pull requests. Generated reports can contain sensitive information even when no credentials are present.
 
+## 🏗️ Architecture
+
+AWS FinOps Copilot uses a modular architecture
+to discover AWS resources, analyze infrastructure
+findings, estimate optimization opportunities,
+and generate actionable reports.
+
+![AWS FinOps Copilot Architecture](docs/images/architecture.png)
+
+Explore the interactive architecture:
+
+[View Interactive Architecture on GitDiagram](https://gitdiagram.com/hamzasaeed2029/aws-finops-copilot)
+
 ## License
 
 [MIT](LICENSE)
