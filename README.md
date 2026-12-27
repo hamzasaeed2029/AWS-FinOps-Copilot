@@ -148,8 +148,6 @@ to discover AWS resources, analyze infrastructure
 findings, estimate optimization opportunities,
 and generate actionable reports.
 
-![AWS FinOps Copilot Architecture](docs/images/architecture.png)
-
 Explore the interactive architecture:
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/hamzasaeed2029/aws-finops-copilot?utm_source=readme&utm_medium=badge)
