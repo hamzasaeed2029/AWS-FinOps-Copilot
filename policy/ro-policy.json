@@ -1,0 +1,34 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "CostAndInventory",
+            "Effect": "Allow",
+            "Action": [
+                "ce:GetCostAndUsage",
+                "compute-optimizer:GetEnrollmentStatus",
+                "compute-optimizer:GetEC2InstanceRecommendations",
+                "compute-optimizer:GetAutoScalingGroupRecommendations",
+                "pricing:GetProducts",
+                "ec2:DescribeInstances",
+                "ec2:DescribeNatGateways",
+                "cloudwatch:GetMetricStatistics",
+                "eks:ListClusters",
+                "eks:ListNodegroups",
+                "eks:DescribeNodegroup",
+                "autoscaling:DescribeAutoScalingGroups",
+                "s3:ListAllMyBuckets"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Sid": "BucketConfigurationOnly",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetBucketVersioning",
+                "s3:GetLifecycleConfiguration"
+            ],
+            "Resource": "arn:aws:s3:::*"
+        }
+    ]
+}

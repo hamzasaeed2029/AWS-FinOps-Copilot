@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.venv/
+.aws/
+credentials
+*.creds
+*.pem
+*.key
+
+# Generated reports can contain sensitive infrastructure and billing data
+reports/
+finops_report.html
+finops_report.md
+
+# Backup folder (optional)
+bkup_backend/
