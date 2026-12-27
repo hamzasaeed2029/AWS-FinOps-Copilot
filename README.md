@@ -152,7 +152,7 @@ and generate actionable reports.
 
 Explore the interactive architecture:
 
-[View Interactive Architecture on GitDiagram](https://gitdiagram.com/hamzasaeed2029/aws-finops-copilot)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/hamzasaeed2029/aws-finops-copilot?utm_source=readme&utm_medium=badge)
 
 ## License
 
